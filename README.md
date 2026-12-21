@@ -1,4 +1,4 @@
-# 307 LogoBox
+# 307 LightBox
 Static single-page website prototype. Open index.html in a browser or open this folder in Codex. No build tools required.
 
 ## Update the gallery
